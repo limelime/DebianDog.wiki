@@ -42,11 +42,11 @@ zh_TW.UTF-8
 ### References
 
 *   http://murga-linux.com/puppy/viewtopic.php?p=829186#829186
+*   http://meta.wikimedia.org/wiki/List_of_Wikipedias
 *   http://unix.stackexchange.com/questions/39542/how-to-make-chinese-characters-display-properly-on-chromium
 *   https://packages.debian.org/wheezy/fonts/
 *   https://fruit.je/utf-8
 *   http://unix.stackexchange.com/questions/14027/what-fonts-are-good-for-unicode-glyphs
 *   https://packages.debian.org/search?keywords=unifont
-*   http://meta.wikimedia.org/wiki/List_of_Wikipedias
 *   http://git.wikimedia.org/blob/mediawiki%2Fcore.git/HEAD/languages%2FNames.php
 
