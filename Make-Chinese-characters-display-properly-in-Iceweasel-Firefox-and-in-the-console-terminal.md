@@ -2,23 +2,23 @@
 Boot in **DebianDog live-boot v3 in RAM live persistence** of DebianDog-Wheezy-openbox_xfce.iso.
 
 ### Install local
-<code lang="bash">
+```
 apt-get update 
 apt-get install locales 
-</code>
+```
 
 
-<code lang="bash">
+```
 dpkg-reconfigure locales
 # Select en_US.UTF-8 UTF-8.
 # Set default locale to en_US.UTF-8.
-</code>
+```
 
 ### Install your desired fonts(e.g. Chinese)
-<code lang="bash">
+```
 # Install Chinese fonts so that it display correctly in Iceweseal/Firefox and in the console.
 apt-get install fonts-arphic-ukai fonts-arphic-uming
-</code>
+```
 
 ### Reboot
 Reboot so that changes will take effect.
@@ -37,7 +37,7 @@ zh_CN
 zh_CN.UTF-8
 zh_TW
 zh_TW.UTF-8
-</code>
+```
 
 ### References
 
