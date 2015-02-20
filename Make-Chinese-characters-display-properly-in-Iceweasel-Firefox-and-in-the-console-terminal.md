@@ -29,7 +29,7 @@ Reboot so that changes will take effect.
 1.  To keep your locale small, `apt-get install localepurge`.
 2.  Edit `/etc/locale.nopurge` to keep the locale you like to preserve. For example, I want to preserve all Chinese locales. Therefore, I will add the followings:
 
-<code>
+```
 en 
 en_US.UTF-8
 zh
