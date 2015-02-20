@@ -1,7 +1,7 @@
 ### Boot DebianDog
 Boot in **DebianDog live-boot v3 in RAM live persistence** of DebianDog-Wheezy-openbox_xfce.iso.
 
-### Install local
+### Install locale
 ```
 apt-get update 
 apt-get install locales 
